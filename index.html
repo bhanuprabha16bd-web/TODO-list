@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ToDo</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      display: flex;
+      justify-content: center;
+      margin-top: 60px;
+    }
+
+    .todo-container {
+      background: #fff;
+      width: 350px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .input-section {
+      display: flex;
+      gap: 10px;
+    }
+
+    ol {
+      margin-top: 20px;
+      padding-left: 20px;
+    }
+
+    li {
+      background: #f0f0f0;
+      margin-bottom: 8px;
+      border-radius: 4px;
+      padding: 6px;
+    }
+
+    .task-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .completed {
+      text-decoration: line-through;
+      color: gray;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="todo-container">
+    <h3>ToDo List</h3>
+
+    <div class="input-section">
+      <input type="text" id="taskInput" placeholder="Enter task">
+      <button id="addTaskBtn">Add</button>
+    </div>
+
+    <ol id="taskList"></ol>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
